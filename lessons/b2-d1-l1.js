@@ -176,7 +176,7 @@ window.LESSONS['b2-d1-l1'] = {
       zhNote: '当先行词带有否定含义（如 ne…pas de、aucun）时，关系从句需使用虚拟式。',
       examples: [
         ['L’anthropologie n’a pas trouvé de sociétés qui en soient dépourvues.', 'Anthropology has not found any societies devoid of them.', '人类学尚未发现任何没有姓名的社会。'],
-        ['La France est une des seules lois au monde qui garantisse l’anonymat.', 'French law is one of the only ones in the world to guarantee anonymity.', '法国法律是世界上极少数保障匿名的法律之一。']
+        ['La loi française est une des seules au monde qui garantisse l’anonymat.', 'French law is one of the only ones in the world to guarantee anonymity.', '法国法律是世界上极少数保障匿名的法律之一。']
       ]
     }
   ]

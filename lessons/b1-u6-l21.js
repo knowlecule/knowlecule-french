@@ -64,10 +64,10 @@ window.LESSONS['b1-u6-l21'] = {
   ],
   dialogues: [
     {
-      title: 'Drôle de normes : l’inspection d’hygiène',
+      title: 'Drôles de normes : l’inspection d’hygiène',
       lines: [
         ['Services de l’hygiène ! Vous me connaissez… Je vais être impitoyable.', 'Hygiene Services! You know me… I’m going to be merciless.', '卫生监督部门！你们了解我的……我可是铁面无私的。'],
-        ['Hmm… Dix centimètres par-ci, deux autres par là… Une rangée de carrelage en moins… Et j’en passe !', 'Hmm… Ten centimeters here, two more there… One row of tiles missing… And so on!', '嗯……这里差十厘米，那里差两厘米……少了一排瓷砖……还有别的就不多说了！'],
+        ['Hmm… Dix centimètres par-ci, deux autres par-là… Une rangée de carrelage en moins… Et j’en passe !', 'Hmm… Ten centimeters here, two more there… One row of tiles missing… And so on!', '嗯……这里差十厘米，那里差两厘米……少了一排瓷砖……还有别的就不多说了！'],
         ['Votre établissement n’est pas aux normes. Comment ça, pas aux normes ?', 'Your establishment does not meet the standards. What do you mean, not up to standard?', '您的餐馆不符合标准。——怎么就不符合标准了？'],
         ['Vous avez un an pour mettre votre cuisine en conformité avec les règlements, sans quoi vous pouvez dire adieu à votre enseigne !', 'You have one year to bring your kitchen into compliance with the regulations, otherwise you can say goodbye to your sign!', '您有一年时间按规定整改厨房，否则就得摘掉招牌关门了！']
       ]

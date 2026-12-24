@@ -65,7 +65,7 @@ window.LESSONS['u5-l19'] = {
       title: 'Carte postale de Barcelone',
       lines: [
         ['Chère Léa,', 'Dear Léa,', '亲爱的莱娅：'],
-        ['Étienne et moi, nous sommes à Barcelone pour le week-end, chez Alicia. Nous sommes arrivées vendredi en avion.', 'Étienne and I are in Barcelona for the weekend, at Alicia’s. We arrived on Friday by plane.', '艾蒂安和我在巴塞罗那艾丽西亚家过周末。我们周五乘飞机到的。'],
+        ['Étienne et moi, nous sommes à Barcelone pour le week-end, chez Alicia. Nous sommes arrivés vendredi en avion.', 'Étienne and I are in Barcelona for the weekend, at Alicia’s. We arrived on Friday by plane.', '艾蒂安和我在巴塞罗那艾丽西亚家过周末。我们周五乘飞机到的。'],
         ['Samedi, Alicia et moi, nous sommes allées faire des courses. Nous avons marché toute la journée.', 'On Saturday, Alicia and I went shopping. We walked all day.', '周六我和艾丽西亚去逛街买东西，走了一整天。'],
         ['Le soir, nous sommes allés au restaurant tous les trois et nous sommes rentrés à deux heures du matin. Nous avons passé une excellente soirée !', 'In the evening, the three of us went to a restaurant and got back at 2 am. We had a wonderful evening!', '晚上我们三人一起去餐厅吃饭，凌晨两点才回来，度过了非常愉快的一晚！'],
         ['Ce matin, nous avons visité le musée Picasso et, cet après-midi, nous sommes allés au parc Güell. C’est magnifique !', 'This morning we visited the Picasso Museum, and this afternoon we went to Park Güell. It’s magnificent!', '今天上午我们参观了毕加索博物馆，下午去了古埃尔公园，太美了！'],

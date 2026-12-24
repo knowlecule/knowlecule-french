@@ -102,7 +102,7 @@ window.LESSONS['u7-l28'] = {
       title: 'La préposition en (temps, lieu, manière)',
       en: 'Uses of the Preposition en',
       zh: '介词 en 的常见用法',
-      note: 'Used before months/seasons (en août), countries/accommodation types (en France, en location, en camping), and group status (en famille, en couple).',
+      note: 'Used before months/seasons (en août), feminine countries / accommodation types (en France, en location, en camping), and group status (en famille, en couple).',
       zhNote: '用于月份（en août）、阴性国家或住宿方式（en location, en camping）以及同行状态（en famille, en couple）。',
       examples: [
         ['80 % partent en juillet ou en août.', '80% leave in July or August.', '80% 的人在七月或八月出发。'],

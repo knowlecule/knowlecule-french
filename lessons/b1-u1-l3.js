@@ -100,7 +100,7 @@ window.LESSONS['b1-u1-l3'] = {
     'installer': {
       tense: 'Présent',
       forms: [
-        ['je', 'installe'], ['nous', 'installons'],
+        ['j’', 'installe'], ['nous', 'installons'],
         ['tu', 'installes'], ['vous', 'installez'],
         ['il / elle', 'installe'], ['ils / elles', 'installent']
       ]
@@ -132,7 +132,7 @@ window.LESSONS['b1-u1-l3'] = {
     'arroser': {
       tense: 'Présent',
       forms: [
-        ['je', 'arrose'], ['nous', 'arrosons'],
+        ['j’', 'arrose'], ['nous', 'arrosons'],
         ['tu', 'arroses'], ['vous', 'arrosez'],
         ['il / elle', 'arrose'], ['ils / elles', 'arrosent']
       ]

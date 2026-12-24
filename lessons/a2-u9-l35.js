@@ -100,7 +100,7 @@ window.LESSONS['a2-u9-l35'] = {
         rows: [
           ['Affirmatif (certitude / opinion)', 'Indicatif', 'Je crois qu’il a raison. / Il est certain qu’on peut aider.'],
           ['Négatif (doute)', 'Subjonctif', 'Je ne crois pas qu’il ait raison. / Je ne pense pas que ce soit vrai.'],
-          ['Interrogatif (doute)', 'Subjonctif', 'Tu crois qu’il ait raison ?']
+          ['Interrogatif (doute)', 'Subjonctif', 'Crois-tu qu’il ait raison ?']
         ]
       }
     },

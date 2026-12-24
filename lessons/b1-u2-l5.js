@@ -92,7 +92,7 @@ window.LESSONS['b1-u2-l5'] = {
     'appartenir': {
       tense: 'Présent',
       forms: [
-        ['je', 'appartiens'], ['nous', 'appartenons'],
+        ['j’', 'appartiens'], ['nous', 'appartenons'],
         ['tu', 'appartiens'], ['vous', 'appartenez'],
         ['il / elle', 'appartient'], ['ils / elles', 'appartiennent']
       ]
@@ -124,7 +124,7 @@ window.LESSONS['b1-u2-l5'] = {
     'assurer': {
       tense: 'Présent',
       forms: [
-        ['je', 'assure'], ['nous', 'assurons'],
+        ['j’', 'assure'], ['nous', 'assurons'],
         ['tu', 'assures'], ['vous', 'assurez'],
         ['il / elle', 'assure'], ['ils / elles', 'assurent']
       ]
@@ -132,7 +132,7 @@ window.LESSONS['b1-u2-l5'] = {
     'abandonner': {
       tense: 'Présent',
       forms: [
-        ['je', 'abandonne'], ['nous', 'abandonnons'],
+        ['j’', 'abandonne'], ['nous', 'abandonnons'],
         ['tu', 'abandonnes'], ['vous', 'abandonnez'],
         ['il / elle', 'abandonne'], ['ils / elles', 'abandonnent']
       ]

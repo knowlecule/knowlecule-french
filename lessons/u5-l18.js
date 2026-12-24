@@ -66,7 +66,7 @@ window.LESSONS['u5-l18'] = {
       lines: [
         ['— Alors, Fabien, qu’est-ce que tu as fait hier ?', '— So Fabien, what did you do yesterday?', '法比安，你昨天干嘛了？'],
         ['— Eh bien, j’ai fait les magasins.', '— Well, I went shopping.', '我去逛街了。'],
-        ['— Oui, oui. C’est pour le ski. Je pars à Val d’Isère dimanche.', '— Yes, yes. It’s for skiing. I’m leaving for Val d’Isère on Sunday.', '对，为了滑雪。周日我出发去瓦勒迪泽尔。'],
+        ['— Oui, oui. C’est pour le ski. Je pars à Val-d’Isère dimanche.', '— Yes, yes. It’s for skiing. I’m leaving for Val-d’Isère on Sunday.', '对，为了滑雪。周日我出发去瓦勒迪泽尔。'],
         ['— Et qu’est-ce que tu as acheté, alors ? — J’ai acheté ces chaussures.', '— And what did you buy then? — I bought these shoes.', '那你买了什么？——我买了这双鞋。'],
         ['— Waouh ! Elles sont très jolies ! — Ce sont des chaussures de ski, c’est tout ! J’ai aussi pris un pull.', '— Wow! They’re very pretty! — They’re just ski boots! I also got a sweater.', '哇，真好看！——就是滑雪鞋啦！我还买了一件毛衣。'],
         ['— Ah oui, c’est un beau pull. — Hum, il est très chaud.', '— Oh yes, it’s a nice sweater. — Yes, it’s very warm.', '嗯，挺好看的毛衣。——很暖和。'],

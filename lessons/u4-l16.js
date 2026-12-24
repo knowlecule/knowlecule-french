@@ -234,7 +234,11 @@ window.LESSONS['u4-l16'] = {
       en: 'Irregular sortir & Accent Shift in se promener',
       zh: '第三组动词 sortir 与变音 se promener',
       note: 'sortir drops t in singular (je sors, il sort) and keeps it in plural (nous sortons, ils sortent). se promener adds è when the ending is mute.',
-      zhNote: 'sortir 单数去 t（je sors / il sort），复数保留 t（nous sortons / ils sortent）；se promener 在不发音词尾前 e 变为 è。'
+      zhNote: 'sortir 单数去 t（je sors / il sort），复数保留 t（nous sortons / ils sortent）；se promener 在不发音词尾前 e 变为 è。',
+        examples: [
+          ['Je sors ce soir, nous sortons avec des amis.', 'I am going out tonight, we are going out with friends.', '我今晚出去，我们和朋友一起出去。'],
+          ['Elle se promène au parc, nous nous promenons le dimanche.', 'She walks in the park, we go for a walk on Sundays.', '她在公园散步，我们周日散步。']
+        ]
     }
   ]
 };

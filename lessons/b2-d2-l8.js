@@ -21,7 +21,7 @@ window.LESSONS['b2-d2-l8'] = {
         ['un mode d’alimentation', 'diet / way of eating', '饮食方式', 'm'],
         ['une épreuve', 'sporting event / trial', '比赛项目；考验', 'f'],
         ['un palmarès', 'list of winners / record of achievements', '获奖名录；排行榜', 'm'],
-        ['un contrôle anti-dopage', 'anti-doping test', '兴奋剂检测', 'm'],
+        ['un contrôle antidopage', 'anti-doping test', '兴奋剂检测', 'm'],
         ['un effet dissuasif', 'deterrent effect', '威慑效果', 'm'],
         ['une preuve', 'proof / evidence', '证据', 'f']
       ]
@@ -64,7 +64,7 @@ window.LESSONS['b2-d2-l8'] = {
     {
       title: 'Le Malade imaginaire : Argan et ses médecins',
       lines: [
-        ['Argan est un riche notable parfaitement bien portant, mais comme il croit qu’il est très malade, il s’entoure de médecins.', 'Argan is a wealthy notable in perfect health, yet because he believes he is very ill, he surrounds himself with doctors.', '阿尔冈是一位身体健康却富有的名流，但因为他坚信自己病得很重，便整天围着医生打转。'],
+        ['Argan est un riche notable parfaitement bien portant, mais comme il croit qu’il est très malade, il s’entoure de médecins.', 'Argan is a wealthy notable in perfect health, yet because he believes he is very ill, he surrounds himself with doctors.', '阿尔冈是一位富有的名流，身体其实十分健康，但因为他坚信自己病得很重，便整天围着医生打转。'],
         ['L’un considère qu’on peut guérir avec des remèdes et de la volonté ; l’autre est certain que la maladie tuera Argan s’il ne prend pas ses traitements.', 'One considers that one can be cured with remedies and willpower; the other is certain the illness will kill Argan if he doesn’t take his treatments.', '一位医生认为靠药物和意志力就能痊愈；另一位则确信如果不按时服药，病魔就会夺走阿尔冈的性命。'],
         ['Sous l’influence de ce dernier, Argan multiplie les remèdes, n’étant jamais sûr que l’un soit meilleur que l’autre et doutant qu’on puisse le guérir un jour.', 'Under the latter’s influence, Argan multiplies his remedies, never sure that one is better than the other and doubting that he can ever be cured.', '在后者的影响下，阿尔冈不断增加药方，却从不确定哪一种更好，甚至怀疑自己有朝一日能否痊愈。'],
         ['Pour son propre bien-être, il a l’idée de marier sa fille Angélique à un médecin ; celle-ci cherche des stratagèmes pour échapper à ce mariage forcé.', 'For his own well-being, he gets the idea of marrying his daughter Angélique to a doctor; she looks for schemes to escape this forced marriage.', '为了自己的“健康”，他打算把女儿昂热丽克嫁给一名医生；女儿只好想方设法逃避这门包办婚姻。']

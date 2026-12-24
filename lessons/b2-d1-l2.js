@@ -52,7 +52,7 @@ window.LESSONS['b2-d1-l2'] = {
       items: [
         ['helvétique', 'Swiss (formal)', '瑞士的'],
         ['rafraîchissant', 'refreshing', '令人耳目一新的'],
-        ['dépaysé', 'disoriented / out of one’s element', '感到异乡风情/水土不服的'],
+        ['dépaysé', 'disoriented / out of one’s element', '感到身处异乡、不适应的'],
         ['extraverti', 'extroverted / outgoing', '外向的'],
         ['Il n’y a pas le feu au lac', 'There’s no rush / take it easy', '不用着急；慢慢来'],
         ['sauter à pieds joints', 'to jump right in (with both feet)', '毫不犹豫地跨入'],
@@ -66,7 +66,7 @@ window.LESSONS['b2-d1-l2'] = {
       title: 'Le blog d’une expat suisse',
       lines: [
         ['En escale à Montréal après Montpellier, je vous raconte mes mésaventures d’expat sur « Y’a pas le feu au lac ! ».', 'On a stopover in Montreal after Montpellier, I tell you my expat misadventures on “No fire at the lake!”.', '在蒙彼利埃之后经停蒙特利尔，我在博客《不用着急！》上讲述我的侨居趣事。'],
-        ['Je viens d’une petite ville appelée Neuchâtel, dans la partie francophone du pays. Cela fait de moi une « Suisse-romande ».', 'I come from a small town called Neuchâtel, in the French-speaking part of the country. That makes me a French-speaking Swiss.', '我来自瑞士法语区的小城纳沙泰尔，是一名“瑞士法语区人”。'],
+        ['Je viens d’une petite ville appelée Neuchâtel, dans la partie francophone du pays. Cela fait de moi une « Suisse romande ».', 'I come from a small town called Neuchâtel, in the French-speaking part of the country. That makes me a French-speaking Swiss.', '我来自瑞士法语区的小城纳沙泰尔，是一名“瑞士法语区人”。'],
         ['L’Helvétie et l’Hexagone partagent une frontière ainsi qu’une langue. Leurs cultures ont beau être proches, elles ne sont pas identiques !', 'Switzerland and France share a border and a language. Even though their cultures are close, they are not identical!', '瑞士与法国共享边界与语言。尽管两国文化相近，却并非完全相同！'],
         ['À cause des réflexes suisses que j’ai gardés, j’ai voulu m’inscrire au registre des habitants dès mon arrivée… à la mairie, ils m’ont regardée avec de gros yeux.', 'Because of the Swiss reflexes I kept, I wanted to register on the residents’ register as soon as I arrived… at town hall, they stared at me wide-eyed.', '由于保留着瑞士习惯，我一到就想去居民登记处报到……结果市政厅的工作人员瞪大眼睛看着我。']
       ]

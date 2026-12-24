@@ -166,7 +166,7 @@ window.LESSONS['b2-d5-l20'] = {
         rows: [
           ['à condition de / que', 'infinitif / subjonctif', 'J’accepte à condition d’être payé.'],
           ['pourvu que', 'subjonctif', 'Nous irons skier pourvu qu’il y ait de la neige.'],
-          ['à moins de / que', 'nom / subjonctif', 'Il viendra à moins qu’un imprévu ne surgisse.'],
+          ['à moins de / que', 'infinitif / subjonctif', 'Il viendra à moins qu’un imprévu ne surgisse.'],
           ['sauf si / sauf que', 'indicatif', 'Tout s’est bien passé, sauf qu’il a plu.']
         ]
       }

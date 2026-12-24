@@ -55,8 +55,8 @@ window.LESSONS['u1-l4'] = {
         ['Cayenne', 'Cayenne', '卡宴'],
         ['québécois', 'Québécois (m.)', '魁北克的（阳性）'],
         ['québécoise', 'Québécoise (f.)', '魁北克的（阴性）'],
-        ['guyanais', 'Guianese (m.)', '圭亚那的（阳性）'],
-        ['guyanaise', 'Guianese (f.)', '圭亚那的（阴性）'],
+        ['guyanais', 'Guianese (m.)', '法属圭亚那的（阳性）'],
+        ['guyanaise', 'Guianese (f.)', '法属圭亚那的（阴性）'],
         ['l’espagnol', 'Spanish language', '西班牙语', 'm']
       ]
     },
@@ -102,7 +102,7 @@ window.LESSONS['u1-l4'] = {
         ['Salut ! Je m’appelle Diouf. J’ai 29 ans. J’habite à Dakar au Sénégal. Je vais souvent au cinéma. Je cherche un correspondant en France ou au Canada.', 'Hi! My name is Diouf. I am 29. I live in Dakar, Senegal. I often go to the cinema. I am looking for a pen pal in France or Canada.', '你好！我叫迪乌夫，29 岁，住在塞内加尔达喀尔。我常去电影院，想在法国或加拿大找一位笔友。'],
         ['Je m’appelle Antoine. J’ai 25 ans et j’habite à Bruxelles, en Belgique. Je suis étudiant. J’aime la lecture, la nature et la musique classique.', 'My name is Antoine. I am 25 and live in Brussels, Belgium. I am a student. I like reading, nature, and classical music.', '我叫安托万，25 岁，住在比利时布鲁塞尔，是一名大学生。我喜欢阅读、大自然和古典音乐。'],
         ['Moi, c’est Marion. Je suis québécoise. J’ai 18 ans et j’habite à Montréal. J’aime le sport : le volley-ball, le golf… Je cherche une amie en Europe.', 'I’m Marion. I am from Quebec. I am 18 and live in Montreal. I like sports: volleyball, golf… I am looking for a female friend in Europe.', '我叫玛丽昂，魁北克人，18 岁，住在蒙特利尔。我喜欢运动：排球、高尔夫……想在欧洲找一位女性笔友。'],
-        ['Bonjour, je m’appelle Pauline et j’ai 31 ans. Je suis guyanaise : j’habite à Cayenne. Je suis secrétaire. J’aime beaucoup la danse.', 'Hello, my name is Pauline and I am 31. I am from French Guiana and live in Cayenne. I am a secretary. I love dancing.', '你好，我叫波丽娜，31 岁，圭亚那人，住在卡宴，是一名秘书。我非常喜欢舞蹈。'],
+        ['Bonjour, je m’appelle Pauline et j’ai 31 ans. Je suis guyanaise : j’habite à Cayenne. Je suis secrétaire. J’aime beaucoup la danse.', 'Hello, my name is Pauline and I am 31. I am from French Guiana and live in Cayenne. I am a secretary. I love dancing.', '你好，我叫波丽娜，31 岁，法属圭亚那人，住在卡宴，是一名秘书。我非常喜欢舞蹈。'],
         ['Je m’appelle Sandro et j’habite en Suisse, à Lausanne. J’ai 22 ans. Je suis boulanger. J’aime la photo.', 'My name is Sandro and I live in Switzerland, in Lausanne. I am 22. I am a baker. I like photography.', '我叫桑德罗，住在瑞士洛桑，22 岁，是一名面包师。我喜欢摄影。']
       ]
     }

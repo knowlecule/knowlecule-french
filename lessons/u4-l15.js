@@ -212,7 +212,11 @@ window.LESSONS['u4-l15'] = {
       en: 'Present Tense of lire & écrire',
       zh: '不规则动词 lire 与 écrire',
       note: 'Both add distinct stems in plural: lis- / lisez / lisent and écriv- / écrivez / écrivent. Click v. on each card for full conjugation.',
-      zhNote: '复数词干发生变化（lis- 与 écriv-），在词汇卡点击 v. 即可展开朗读全部变位。'
+      zhNote: '复数词干发生变化（lis- 与 écriv-），在词汇卡点击 v. 即可展开朗读全部变位。',
+        examples: [
+          ['Je lis le journal, nous lisons des romans.', 'I read the newspaper, we read novels.', '我看报纸，我们读小说。'],
+          ['Tu écris un mail, ils écrivent une lettre.', 'You write an email, they write a letter.', '你写邮件，他们写信。']
+        ]
     }
   ]
 };

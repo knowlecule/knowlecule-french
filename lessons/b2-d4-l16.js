@@ -76,7 +76,7 @@ window.LESSONS['b2-d4-l16'] = {
     {
       title: 'Contre la destruction de l’ancien cinéma !',
       lines: [
-        ['Le Palace est un bâtiment Art-Nouveau fermé depuis 2010 alors que rien ne le justifiait ; il est désormais menacé de destruction.', 'Le Palace is an Art Nouveau building closed since 2010 when nothing justified it; it is now threatened with demolition.', '皇宫影院是一座新艺术风格建筑，2010 年起无故关闭，如今面临拆除威胁。'],
+        ['Le Palace est un bâtiment Art nouveau fermé depuis 2010 alors que rien ne le justifiait ; il est désormais menacé de destruction.', 'Le Palace is an Art Nouveau building closed since 2010 when nothing justified it; it is now threatened with demolition.', '皇宫影院是一座新艺术风格建筑，2010 年起无故关闭，如今面临拆除威胁。'],
         ['Pourtant, contrairement à ce qu’on nous affirme, le bâtiment n’est pas insalubre et, si vieux qu’il soit, il doit être sauvé !', 'Yet, contrary to what we are told, the building is not unsanitary and, old as it may be, it must be saved!', '然而与官方说法相反，该建筑并非危房，无论它多么老旧，都必须被挽救！'],
         ['Au lieu de chercher des financements pour le réhabiliter et bien que nous ayons proposé des solutions viables, la majorité municipale préfère vendre le terrain à un promoteur.', 'Instead of seeking funding to restore it and although we proposed viable solutions, the city majority prefers to sell the land to a developer.', '市政多数派非但不去筹资修缮，也不顾我们提出了可行方案，反而执意将地块卖给开发商。'],
         ['Autant ils veulent le détruire, autant nous voulons le sauvegarder ! Qui que vous soyez, mobilisez-vous avec nous !', 'As much as they want to destroy it, we want to preserve it! Whoever you are, mobilize with us!', '他们越想拆毁，我们越要守护！无论您是谁，请与我们一同行动起来！']

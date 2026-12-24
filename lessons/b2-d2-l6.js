@@ -166,7 +166,7 @@ window.LESSONS['b2-d2-l6'] = {
       zhNote: '前后主语一致时用 à condition de + 不定式；主语不一致时用 à condition que + 虚拟式，均表示“只要…… / 以……为前提”。',
       examples: [
         ['Recourir à des médicaments peut être utile, à condition de respecter la posologie.', 'Using medication can help, provided you follow the dosage.', '使用药物可能有效，前提是遵守用药剂量。'],
-        ['Le médecin prescrira ce traitement à condition que vous passiez un examen.', 'The doctor will prescribe this treatment provided you take an exam.', '只要您做一项检查，医生就会开这个疗程。']
+        ['Le médecin prescrira ce traitement à condition que vous passiez un examen.', 'The doctor will prescribe this treatment provided you undergo a medical test.', '只要您做一项检查，医生就会开这个疗程。']
       ]
     }
   ]

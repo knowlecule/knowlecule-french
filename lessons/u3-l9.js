@@ -111,7 +111,7 @@ window.LESSONS['u3-l9'] = {
         ['— Loca-loisirs, Alain Dauger. Bonjour.', '— Loca-loisirs, Alain Dauger speaking. Hello.', '快乐租房，阿兰·多热，您好。'],
         ['— Oui, bonjour, je suis Richard Soisson.', '— Hello, I am Richard Soisson.', '您好，我是理查德·苏瓦松。'],
         ['— Ah ! Bonjour, monsieur Soisson. Comment allez-vous ?', '— Oh! Hello, Mr. Soisson. How are you?', '啊，您好，苏瓦松先生！您近来好吗？'],
-        ['— Bien, merci. J’ai deux questions pour l’appartement au coin de la rue Victor-Hugo et de la rue Michelet.', '— Well, thanks. I have two questions about the apartment at the corner of Victor-Hugo and Michelet.', '很好，谢谢。关于雨果街和米什莱街转角的那套公寓，我有两个问题。'],
+        ['— Bien, merci. J’ai deux questions pour l’appartement au coin de la rue Victor-Hugo et de la rue Michelet.', '— Fine, thanks. I have two questions about the apartment at the corner of Victor-Hugo and Michelet.', '很好，谢谢。关于雨果街和米什莱街转角的那套公寓，我有两个问题。'],
         ['— L’appartement près de notre agence, c’est ça ?', '— The apartment near our agency, right?', '就是我们中介附近那套，对吗？'],
         ['— Oui, c’est ça. Est-ce qu’il y a une fenêtre dans la salle de bains ?', '— Yes, that’s it. Is there a window in the bathroom?', '对。浴室里有窗户吗？'],
         ['— Non.', '— No.', '没有。'],

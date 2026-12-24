@@ -84,7 +84,7 @@ window.LESSONS['b1-u2-l6'] = {
     'acquérir': {
       tense: 'Présent',
       forms: [
-        ['je', 'acquiers'], ['nous', 'acquérons'],
+        ['j’', 'acquiers'], ['nous', 'acquérons'],
         ['tu', 'acquiers'], ['vous', 'acquérez'],
         ['il / elle', 'acquiert'], ['ils / elles', 'acquièrent']
       ]
@@ -100,7 +100,7 @@ window.LESSONS['b1-u2-l6'] = {
     'anticiper': {
       tense: 'Présent',
       forms: [
-        ['je', 'anticipe'], ['nous', 'anticipons'],
+        ['j’', 'anticipe'], ['nous', 'anticipons'],
         ['tu', 'anticipes'], ['vous', 'anticipez'],
         ['il / elle', 'anticipe'], ['ils / elles', 'anticipent']
       ]
@@ -116,7 +116,7 @@ window.LESSONS['b1-u2-l6'] = {
     'atteindre': {
       tense: 'Présent',
       forms: [
-        ['je', 'atteins'], ['nous', 'atteignons'],
+        ['j’', 'atteins'], ['nous', 'atteignons'],
         ['tu', 'atteins'], ['vous', 'atteignez'],
         ['il / elle', 'atteint'], ['ils / elles', 'atteignent']
       ]

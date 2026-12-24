@@ -20,7 +20,7 @@ window.LESSONS['b2-d3-l10'] = {
         ['un renseignement', 'piece of information', '信息；咨询', 'm'],
         ['un visa de court séjour', 'short-stay visa', '短期签证', 'm'],
         ['un certificat d’hébergement', 'proof of accommodation', '住宿证明', 'm'],
-        ['une préfecture', 'prefecture (local admin office)', '省政府；警察局', 'f'],
+        ['une préfecture', 'prefecture (local admin office)', '省政府（地方行政机关）', 'f'],
         ['un consulat', 'consulate', '领事馆', 'm'],
         ['une pièce justificative', 'supporting document', '证明材料', 'f'],
         ['une disposition', 'legal provision / clause', '条款；规定', 'f'],
@@ -119,7 +119,7 @@ window.LESSONS['b2-d3-l10'] = {
       forms: [
         ['j’', 'étaie'], ['nous', 'étayons'],
         ['tu', 'étaies'], ['vous', 'étayez'],
-        ['il / elle', 'étaie'], ['ils / elles', 'étayent']
+        ['il / elle', 'étaie'], ['ils / elles', 'étaient']
       ]
     },
     'joindre': {

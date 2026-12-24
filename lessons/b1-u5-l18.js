@@ -38,7 +38,7 @@ window.LESSONS['b1-u5-l18'] = {
         ['s’investir', 'to invest oneself / get involved', '全身心投入', 'v'],
         ['entreprendre', 'to undertake / start', '着手；创业', 'v'],
         ['subvenir à', 'to provide for (needs)', '供给；维持生计', 'v'],
-        ['se produire', 'to produce oneself / perform', '自制；登台演出', 'v'],
+        ['se produire', 'to happen / to perform (on stage) / to produce oneself', '发生；登台演出；自己制作', 'v'],
         ['tourner', 'to shoot (a film)', '拍摄（电影）', 'v']
       ]
     },
@@ -66,7 +66,7 @@ window.LESSONS['b1-u5-l18'] = {
       lines: [
         ['Michel, 43 ans, ouvrier du bâtiment, a gagné 2,3 millions d’euros au Loto en février.', 'Michel, 43, a construction worker, won 2.3 million euros in the Loto in February.', '43 岁的建筑工人米歇尔二月份中了 230 万欧元彩票大奖。'],
         ['« Je suis devenu propriétaire, j’ai arrêté de travailler et j’ai demandé à mes amis de me prévenir s’ils constataient que je prenais la grosse tête. »', '“I became a homeowner, I stopped working, and I asked my friends to warn me if they noticed me getting a big head.”', '“我买了房，辞了工作，还请朋友们如果发现我飘飘然了就提醒我。”'],
-        ['« Après, j’hésite encore entre créer une petite entreprise ou m’investir bénévolement dans une association. »', '“Later, I’m still hesitating between starting a small business or volunteering in an association.”', '“之后，我还在创办小企业或去协会做志愿者之间犹豫。”'],
+        ['« Après, j’hésite encore entre créer une petite entreprise et m’investir bénévolement dans une association. »', '“Later, I’m still hesitating between starting a small business and volunteering in an association.”', '“之后，我还在创办小企业或去协会做志愿者之间犹豫。”'],
         ['À l’inverse, Denis, fan d’Elvis Presley qui a remporté 3 millions d’euros, ne souhaite pas changer ses habitudes de vie.', 'Conversely, Denis, an Elvis Presley fan who won 3 million euros, does not wish to change his lifestyle.', '相反，赢得 300 万欧元的猫王粉丝德尼却不想改变自己的生活习惯。'],
         ['Mis à part un voyage à Memphis et l’achat d’une maison, il désire continuer à travailler comme avant.', 'Apart from a trip to Memphis and buying a house, he wants to keep working as before.', '除了去孟菲斯旅行和买套房子外，他希望像从前一样继续工作。']
       ]

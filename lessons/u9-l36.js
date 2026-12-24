@@ -72,7 +72,7 @@ window.LESSONS['u9-l36'] = {
       title: 'Bilan des temps A1',
       en: 'A1 Tense Summary',
       zh: 'A1 阶段核心时态总览',
-      note: 'Across Taxi! A1 (U1–U9), you have mastered 5 core tenses and moods.',
+      note: 'Across Taxi! A1 (U1–U9), you have covered the core A1 tenses and moods: present, imperative, passé composé, imparfait, recent past, near future and simple future.',
       zhNote: '至此你已完成 A1 阶段全部核心时态与语式：现在时、命令式、复合过去时、未完成过去时、最近过去/将来时与简单将来时。',
       table: {
         headers: ['Temps', 'Structure / Usage', 'Exemple'],

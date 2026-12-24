@@ -115,7 +115,7 @@ window.LESSONS['b1-u3-l11'] = {
     'admettre': {
       tense: 'Présent',
       forms: [
-        ['je', 'admets'], ['nous', 'admettons'],
+        ['j’', 'admets'], ['nous', 'admettons'],
         ['tu', 'admets'], ['vous', 'admettez'],
         ['il / elle', 'admet'], ['ils / elles', 'admettent']
       ]
@@ -159,7 +159,7 @@ window.LESSONS['b1-u3-l11'] = {
           ['Certitude', 'sûr, certain, évident, clair, inévitable', 'certainement, évidemment, vraiment, réellement'],
           ['Incertitude', 'douteux, possible, incertain, probable', 'sans doute, peut-être, probablement'],
           ['Appréciation (+)', 'intéressant, épatant, formidable, génial', 'heureusement, franchement, super, assez'],
-          ['Appréciation (–)', 'ennuyant, fatigant, nul, inutile', 'malheureusement, hélas']
+          ['Appréciation (–)', 'ennuyeux, fatigant, nul, inutile', 'malheureusement, hélas']
         ]
       }
     },

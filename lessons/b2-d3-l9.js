@@ -164,7 +164,7 @@ window.LESSONS['b2-d3-l9'] = {
         headers: ['Structure', 'Exemple'],
         rows: [
           ['X fois plus / moins + adj. + que', 'Le Népal est trois fois plus peuplé que la Suisse.'],
-          ['avoir + X fois plus de + nom + que de', 'On compte trois fois plus de migrations internes que de migrations internationales.'],
+          ['compter / avoir + X fois plus de + nom + que de + nom', 'On compte trois fois plus de migrations internes que de migrations internationales.'],
           ['A a doublé / triplé', 'Le nombre de voyageurs a doublé ; le chiffre d’affaires a triplé en un an.']
         ]
       }

@@ -92,7 +92,7 @@ window.LESSONS['b1-u3-l9'] = {
     'accéder': {
       tense: 'Présent',
       forms: [
-        ['je', 'accède'], ['nous', 'accédons'],
+        ['j’', 'accède'], ['nous', 'accédons'],
         ['tu', 'accèdes'], ['vous', 'accédez'],
         ['il / elle', 'accède'], ['ils / elles', 'accèdent']
       ]

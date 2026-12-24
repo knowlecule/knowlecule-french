@@ -163,7 +163,11 @@ window.LESSONS['u1-l2'] = {
       en: 'Feminine Forms of Professions',
       zh: '职业名词的阴性形式',
       note: 'Nouns ending in -e stay unchanged (le/la secrétaire, photographe); -teur often becomes -trice (directeur → directrice).',
-      zhNote: '以 -e 结尾的职业词形不变（secrétaire, photographe）；-teur 常变为 -trice（directeur → directrice）。'
+      zhNote: '以 -e 结尾的职业词形不变（secrétaire, photographe）；-teur 常变为 -trice（directeur → directrice）。',
+        examples: [
+          ['Il est directeur, elle est directrice.', 'He is a director, she is a director.', '他是经理，她也是经理。'],
+          ['Marc est secrétaire et Julie est secrétaire aussi.', 'Marc is a secretary and Julie is a secretary too.', '马克是秘书，朱莉也是秘书。']
+        ]
     }
   ]
 };

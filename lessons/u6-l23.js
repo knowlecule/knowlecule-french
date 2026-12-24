@@ -75,7 +75,7 @@ window.LESSONS['u6-l23'] = {
         ['— Tu la connais bien, toi, Colette. Quels sont ses goûts ? Qu’est-ce qu’elle aime ?', '— You know Colette well. What are her tastes? What does she like?', '你很了解科莱特呀，她有什么喜好？'],
         ['— Je ne sais pas, moi… Offrez-lui des fleurs… Ou pourquoi pas un CD de Pavarotti ? Elle l’adore ! — Ce n’est pas très original !', '— I don’t know… Give her flowers… Or why not a Pavarotti CD? She loves him! — That’s not very original!', '我也不太确定……送花？或者一张帕瓦罗蒂的唱片？她可喜欢他了！——太没创意了！'],
         ['— Bon, alors, vous pouvez lui offrir un livre d’art sur la photo ou sur la peinture.', '— Well then, you can give her an art book on photography or painting.', '那你们可以送她一本关于摄影或绘画的艺术画册。'],
-        ['— Ah ! oui, tiens, ça c’est une bonne idée… Ah ! mais non, le directeur lui achète un livre !', '— Oh yes, that’s a good idea… Oh no, the director is buying her a book!', '对哦，这主意不错……啊不行，经理已经给她买书了！']
+        ['— Ah ! oui, tiens, ça c’est une bonne idée… Ah ! mais non, le directeur lui achète un livre !', '— Oh yes, that’s a good idea… Oh no, the director is buying her a book!', '对哦，这主意不错……啊不行，经理要给她买书！']
       ]
     }
   ],
@@ -115,7 +115,7 @@ window.LESSONS['u6-l23'] = {
     'quitter': {
       tense: 'Présent',
       forms: [
-        ['je', 'quitte'], ['nous', 'quitterons' === 'quitterons' ? 'quittons' : 'quittons'],
+        ['je', 'quitte'], ['nous', 'quittons'],
         ['tu', 'quittes'], ['vous', 'quittez'],
         ['il / elle', 'quitte'], ['ils / elles', 'quittent']
       ]

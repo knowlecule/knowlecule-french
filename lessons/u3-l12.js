@@ -86,7 +86,7 @@ window.LESSONS['u3-l12'] = {
     {
       title: 'Guide pratique : Marseille',
       lines: [
-        ['Marseille est au sud de la France, au bord de la mer Méditerranée.', 'Marseille is in the south of France, by the Mediterranean Sea.', '马赛位于法国南部，地中海之滨。'],
+        ['Marseille est dans le sud de la France, au bord de la mer Méditerranée.', 'Marseille is in the south of France, by the Mediterranean Sea.', '马赛位于法国南部，地中海之滨。'],
         ['En voiture : Paris à 790 kilomètres, Genève à 430 kilomètres, Nice à 250 kilomètres.', 'By car: Paris 790 km, Geneva 430 km, Nice 250 km.', '自驾距离：距巴黎 790 公里，日内瓦 430 公里，尼斯 250 公里。'],
         ['En train : gare Marseille Saint-Charles, 200 trains par jour, à 3 heures de Paris par le TGV Méditerranée.', 'By train: Marseille Saint-Charles station, 200 trains per day, 3 hours from Paris by TGV.', '乘火车：马赛圣夏尔站，每天 200 班列车，乘 TGV 距巴黎 3 小时。'],
         ['À visiter : le Vieux-Port, l’Hôtel de ville, le vieux quartier du Panier et le palais du Pharo.', 'To visit: the Old Port, City Hall, the old Panier district, and Pharo Palace.', '必游景点：老港、市政厅、老帕尼耶街区和法罗宫。'],

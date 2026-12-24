@@ -108,7 +108,7 @@ window.LESSONS['b1-u3-l10'] = {
     'élaborer': {
       tense: 'Présent',
       forms: [
-        ['je', 'élabore'], ['nous', 'élaborons'],
+        ['j’', 'élabore'], ['nous', 'élaborons'],
         ['tu', 'élabores'], ['vous', 'élaborez'],
         ['il / elle', 'élabore'], ['ils / elles', 'élaborent']
       ]
@@ -116,7 +116,7 @@ window.LESSONS['b1-u3-l10'] = {
     'exceller': {
       tense: 'Présent',
       forms: [
-        ['je', 'excelle'], ['nous', 'excellons'],
+        ['j’', 'excelle'], ['nous', 'excellons'],
         ['tu', 'excelles'], ['vous', 'excellez'],
         ['il / elle', 'excelle'], ['ils / elles', 'excellent']
       ]
@@ -124,7 +124,7 @@ window.LESSONS['b1-u3-l10'] = {
     'enchaîner': {
       tense: 'Présent',
       forms: [
-        ['je', 'enchaîne'], ['nous', 'enchaînons'],
+        ['j’', 'enchaîne'], ['nous', 'enchaînons'],
         ['tu', 'enchaînes'], ['vous', 'enchaînez'],
         ['il / elle', 'enchaîne'], ['ils / elles', 'enchaînent']
       ]

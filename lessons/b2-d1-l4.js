@@ -64,10 +64,10 @@ window.LESSONS['b2-d1-l4'] = {
     {
       title: 'À la découverte d’un arrière-grand-père comédien',
       lines: [
-        ['VIRGILE : Pendant les repas de famille, j’entendais parler de mon arrière-grand-père René qui avait été une star du cinéma muet bien avant que je naisse.', 'VIRGILE: During family meals, I used to hear about my great-grandfather René who had been a silent-film star long before I was born.', '维尔日尔：家庭聚餐时，我常听人提起曾祖父勒内，早在我出生前他就是无声电影明星了。'],
+        ['VIRGILE : Pendant les repas de famille, j’entendais parler de mon arrière-grand-père René qui avait été une star du cinéma muet bien avant que je naisse.', 'VIRGILE: During family meals, I used to hear about my great-grandfather René who had been a silent-film star long before I was born.', '维吉尔：家庭聚餐时，我常听人提起曾祖父勒内，早在我出生前他就是无声电影明星了。'],
         ['Chaque fois que les adultes parlaient de lui, je ne les écoutais que d’une oreille, jusqu’à ce que je fasse sa connaissance…', 'Whenever the adults talked about him, I only half-listened, until I got to know him…', '每当大人们谈起他，我都只是左耳进右耳出，直到我真正“认识”了他……'],
         ['JOURNALISTE : Alors, vous souvenez-vous du moment où vous l’avez réellement « rencontré » ?', 'JOURNALIST: So, do you remember the moment when you really “met” him?', '记者：那您还记得真正“遇见”他的那一刻吗？'],
-        ['VIRGILE : Aussi longtemps que je vivrai, je me souviendrai de ces instants magiques. Dès qu’on a ouvert les vieilles malles au grenier, il a commencé à exister pour moi.', 'VIRGILE: As long as I live, I will remember those magical moments. As soon as we opened the old trunks in the attic, he began to exist for me.', '维尔日尔：只要我还活着，就会记得那些神奇的时刻。一打开阁楼里的旧箱子，他便在我心中活了起来。'],
+        ['VIRGILE : Aussi longtemps que je vivrai, je me souviendrai de ces instants magiques. Dès qu’on a ouvert les vieilles malles au grenier, il a commencé à exister pour moi.', 'VIRGILE: As long as I live, I will remember those magical moments. As soon as we opened the old trunks in the attic, he began to exist for me.', '维吉尔：只要我还活着，就会记得那些神奇的时刻。一打开阁楼里的旧箱子，他便在我心中活了起来。'],
         ['Pendant que je fouillais, j’ai découvert des photos de tournage. Le film avait à peine débuté que j’ai ressenti sa passion pour le cinéma.', 'While I was rummaging, I discovered on-set photos. The film had barely started when I felt his passion for cinema.', '翻找时我发现了片场照片。电影刚一开场，我就感受到了他对电影的热爱。'],
         ['Au fur et à mesure de mes découvertes, j’étais émerveillé. Désormais, je parle de lui pour qu’on ne l’oublie plus !', 'As my discoveries went on, I was amazed. From now on, I talk about him so he won’t be forgotten!', '随着发现越来越多，我赞叹不已。从此以后，我不断讲述他的故事，好让大家不再遗忘他！']
       ]
@@ -137,8 +137,8 @@ window.LESSONS['b2-d1-l4'] = {
       title: 'L’antériorité et la limite : avant que / jusqu’à ce que + subjonctif',
       en: 'Anteriority & Limit with the Subjunctive',
       zh: '先时性与时间终点（接虚拟式）',
-      note: '“Avant que (+ ne)” and “jusqu’à ce que” require the subjunctive when the two clauses have different subjects. If the subject is the same, use “avant de + infinitive”.',
-      zhNote: '主从句主语不同时，avant que（可带赘词 ne）和 jusqu’à ce que 后接虚拟式；主语相同时，用 avant de + 不定式。',
+      note: '“Avant que (+ ne)” and “jusqu’à ce que” always take the subjunctive. If both clauses share the same subject, replace avant que with “avant de + infinitive”.',
+      zhNote: 'avant que（可带赘词 ne）和 jusqu’à ce que 后一律接虚拟式；若主从句主语相同，则用 avant de + 不定式代替 avant que。',
       examples: [
         ['Il était célèbre bien avant que je naisse.', 'He was famous long before I was born.', '早在我出生前他就已经很出名了。'],
         ['Je ne l’écoutais que d’une oreille jusqu’à ce que je fasse sa connaissance.', 'I only half-listened until I got to know him.', '我原本只是敷衍地听，直到我真正认识了他。']

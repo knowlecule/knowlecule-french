@@ -78,7 +78,7 @@ window.LESSONS['b1-u6-l23'] = {
         ['Un dîner est un moment agréable : il est donc indispensable de respecter certaines règles pour être agréable à ses voisins.', 'A dinner is a pleasant moment: it is therefore essential to follow certain rules to be pleasant to one’s neighbors.', '晚宴是愉快的时刻，因此必须遵守一些礼仪，让邻座感到舒适。'],
         ['Commencez par vous tenir bien droit sur votre chaise : en effet, rester affalé est extrêmement impoli.', 'Start by sitting up straight on your chair: indeed, staying slumped is extremely impolite.', '首先在椅子上要坐姿端正：确实，懒散瘫坐极其失礼。'],
         ['De plus, il est important d’attendre que la maîtresse de maison ait commencé à manger pour commencer soi-même.', 'Moreover, it is important to wait until the hostess has started eating before starting yourself.', '此外，务必等女主人开始用餐后再动筷。'],
-        ['Ne saucez pas votre assiette avec du pain ; au contraire, cette attitude vous ferait passer pour un invité très mal élevé.', 'Do not mop up your plate with bread; on the contrary, that attitude would make you look like a very ill-mannered guest.', '不要用面包擦盘子；恰恰相反，这种举动会让人觉得你非常没有教养。'],
+        ['Ne saucez pas votre assiette avec du pain ; en effet, cette attitude vous ferait passer pour un invité très mal élevé.', 'Do not mop up your plate with bread; indeed, that attitude would make you look like a very ill-mannered guest.', '不要用面包擦盘子；事实上，这种举动会让人觉得你非常没有教养。'],
         ['Bref, n’oubliez jamais que votre comportement à table en dit beaucoup sur vous !', 'In short, never forget that your behavior at the table says a lot about you!', '简言之，永远别忘了你的餐桌举止能反映一个人的修养！']
       ]
     }

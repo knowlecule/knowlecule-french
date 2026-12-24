@@ -89,7 +89,7 @@ window.LESSONS['u3-l10'] = {
         ['— Je n’aime pas le métro.', '— I don’t like the metro.', '我不喜欢坐地铁。'],
         ['— Alors, allez-y en bus ou à vélo : il y a des Vélib’, au coin de la rue.', '— Then go by bus or by bike: there are Vélib’ bikes at the corner.', '那就坐公交或者骑车去，街角有共享单车。'],
         ['— Non, non. J’y vais à pied.', '— No, no. I’m going on foot.', '不不，我走着去。'],
-        ['— Bien. Alors, passez par là. Traversez le boulevard Haussmann et prenez la rue Scribe en face de vous.', '— Fine. Then go that way. Cross Boulevard Haussmann and take Rue Scribe straight ahead.', '好吧。从那边走，穿过奥斯曼大道，走您对面的斯克里布街。'],
+        ['— Bien. Alors, passez par là. Traversez le boulevard Haussmann et prenez la rue Scribe en face de vous.', '— Fine. Then go that way. Cross Boulevard Haussmann and take Rue Scribe in front of you.', '好吧。从那边走，穿过奥斯曼大道，走您对面的斯克里布街。'],
         ['— Tournez à gauche dans la rue Auber. Passez devant la poste et la banque et vous arrivez place de l’Opéra.', '— Turn left into Rue Auber. Pass the post office and the bank and you arrive at Place de l’Opéra.', '左转进奥贝尔街，经过邮局和银行就到歌剧院广场了。'],
         ['— Ensuite, prenez la grande avenue en face et continuez tout droit, jusqu’au bout.', '— Next, take the big avenue opposite and continue straight ahead to the end.', '然后走对面的大道，一直直走到尽头。'],
         ['— Et après, traversez la rue de Rivoli et entrez dans la cour du Louvre. L’entrée du musée est sous la Pyramide.', '— After that, cross Rue de Rivoli and enter the Louvre courtyard. The entrance is under the Pyramid.', '再穿过里沃利街，进入卢浮宫庭院。博物馆入口在金字塔下面。'],

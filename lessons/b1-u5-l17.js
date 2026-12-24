@@ -15,10 +15,10 @@ window.LESSONS['b1-u5-l17'] = {
       en: 'Life Stages & Society',
       zh: '年龄阶段与社会',
       items: [
-        ['un, e trentenaire', 'person in their thirties', '三十多岁的人', 'm'],
-        ['un, e quadragénaire', 'person in their forties', '四十多岁的人', 'm'],
-        ['un, e quinquagénaire', 'person in their fifties', '五十多岁的人', 'm'],
-        ['un, e sexagénaire', 'person in their sixties', '六十多岁的人', 'm'],
+        ['un(e) trentenaire', 'person in their thirties', '三十多岁的人', 'm'],
+        ['un(e) quadragénaire', 'person in their forties', '四十多岁的人', 'm'],
+        ['un(e) quinquagénaire', 'person in their fifties', '五十多岁的人', 'm'],
+        ['un(e) sexagénaire', 'person in their sixties', '六十多岁的人', 'm'],
         ['l’espérance de vie', 'life expectancy', '预期寿命', 'f'],
         ['l’allongement', 'lengthening / extension', '延长', 'm'],
         ['le patrimoine', 'wealth / assets / heritage', '财产；遗产', 'm'],
@@ -40,7 +40,7 @@ window.LESSONS['b1-u5-l17'] = {
         ['jouir de', 'to enjoy / benefit from', '享有；享受', 'v'],
         ['consacrer', 'to devote / dedicate', '奉献；投入', 'v'],
         ['éblouir', 'to dazzle', '使目眩；使惊叹', 'v'],
-        ['assumer', 'to assume / take on', '承担；面对', 'v'],
+        ['assumer', 'to take on / accept', '承担；面对', 'v'],
         ['se différencier', 'to differ / stand out', '有所区别', 'v']
       ]
     },
@@ -154,7 +154,7 @@ window.LESSONS['b1-u5-l17'] = {
           ['chaque', 'Toujours singulier (each)', 'Chaque matin, je prends du café.'],
           ['quelque(s)', 'Sing. (some) / Plur. (a few)', 'Il a proposé quelques projets.'],
           ['plusieurs', 'Toujours pluriel (several)', 'J’ai plusieurs questions.'],
-          ['certain(e)(s)', 'Un(e) certain(e) / certains(es)', 'Certaines difficultés existent encore.'],
+          ['certain(e)(s)', 'Un(e) certain(e) / certain(e)s', 'Certaines difficultés existent encore.'],
           ['aucun(e) / nul(le)', 'Avec ne (no / not any)', 'Je n’ai aucune idée. / Nul besoin.'],
           ['n’importe quel(le)', 'Accord avec le nom (any)', 'Je peux vaincre n’importe quelle difficulté.'],
           ['le/la/les même(s)', 'Avant le nom (the same)', 'Paul et Alice viennent de la même famille.']

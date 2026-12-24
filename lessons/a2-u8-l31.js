@@ -105,8 +105,8 @@ window.LESSONS['a2-u8-l31'] = {
       title: 'Les pronoms COD et COI',
       en: 'Direct (COD) & Indirect (COI) Object Pronouns',
       zh: '直接宾语与间接宾语人称代词',
-      note: 'COD (me, te, le/la, nous, vous, les) replaces a direct object; COI (me, te, lui, nous, vous, leur) replaces à/pour + person. Both precede the conjugated verb (or the infinitive), except in the affirmative imperative where they follow with a hyphen (me/te → moi/toi).',
-      zhNote: 'COD 代替直接宾语，COI 代替 à/pour 引出的指人间接宾语。除肯定命令式外，均置于相关动词前；肯定命令式中置于动词后（me/te 变为 moi/toi）。',
+      note: 'COD (me, te, le/la, nous, vous, les) replaces a direct object; COI (me, te, lui, nous, vous, leur) replaces à + person. Both precede the conjugated verb (or the infinitive), except in the affirmative imperative where they follow with a hyphen (me/te → moi/toi).',
+      zhNote: 'COD 代替直接宾语，COI 代替 à 引出的指人间接宾语。除肯定命令式外，均置于相关动词前；肯定命令式中置于动词后（me/te 变为 moi/toi）。',
       examples: [
         ['Ces photos, je les ai prises en Italie.', 'These photos, I took them in Italy.', '这些照片，我是在意大利拍的。'],
         ['Papa lui a téléphoné.', 'Dad called her.', '爸爸给她打了电话。'],

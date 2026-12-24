@@ -140,7 +140,7 @@ window.LESSONS['b1-u2-l7'] = {
     'indiquer': {
       tense: 'Présent',
       forms: [
-        ['je', 'indique'], ['nous', 'indiquons'],
+        ['j’', 'indique'], ['nous', 'indiquons'],
         ['tu', 'indiques'], ['vous', 'indiquez'],
         ['il / elle', 'indique'], ['ils / elles', 'indiquent']
       ]

@@ -84,7 +84,7 @@ window.LESSONS['b2-d6-l22'] = {
     {
       title: 'Dialogue 1 — À la sortie du restaurant : avis partagés',
       lines: [
-        ['Alors, ce nouveau bistrot ? Moi, je me suis régalée ! Le steak de tofu aux légumes anciens était à tomber par terre !', 'So, how was this new bistro? I had a feast! The tofu steak with heirloom vegetables was to die for!', '这家新餐馆怎么样？我可是大饱口福！那道古法蔬菜配豆腐牛排简直绝了！'],
+        ['Alors, ce nouveau bistrot ? Moi, je me suis régalée ! Le steak de tofu aux légumes anciens était à tomber par terre !', 'So, how was this new bistro? I had a feast! The tofu steak with heirloom vegetables was to die for!', '这家新餐馆怎么样？我可是大饱口福！那道古法蔬菜配豆腐排简直绝了！'],
         ['Vraiment ? Je suis bluffé par ton enthousiasme. Franchement, moi, c’était moyen. Les portions sont minuscules et la sauce du poisson était un peu fade.', 'Really? I’m amazed by your enthusiasm. Honestly, for me, it was average. The portions are tiny and the fish sauce was a bit bland.', '真的吗？你这么兴奋我还挺惊讶的。老实说，我觉得一般般。分量少得可怜，鱼肉酱汁也有点淡。'],
         ['Tu exagères ! Moi, je suis conquise par l’originalité des saveurs et la précision des cuissons. Le chef m’a épatée. Chapeau !', 'You’re exaggerating! I’m won over by the originality of the flavors and the precision of the cooking. The chef impressed me. Hats off!', '你太夸张了！我完全被风味的独创性和火候的精准折服了。主厨太厉害了，佩服！'],
         ['Bof, je ne comprends pas un tel engouement. La présentation laisse à désirer et je m’attendais à mieux. Je ne remettrai plus les pieds ici !', 'Meh, I don’t understand such a craze. The presentation leaves much to be desired and I expected better. I won’t set foot here again!', '也就那样吧，真不理解大家怎么这么追捧。摆盘不尽如人意，我本来期待更高的。我再也不会来这家了！']
@@ -208,7 +208,7 @@ window.LESSONS['b2-d6-l22'] = {
       note: 'Plus que + adjective/adverb indicates that a threshold has been exceeded (recettes plus que banales). S’avérer + adjective/noun means “to turn out to be in reality”.',
       zhNote: 'plus que + 形容词/副词表示超出寻常程度（如 plus que banales）；s’avérer + 形容词/名词表示“最终证明是、结果竟然是”。',
       examples: [
-        ['Nous avons trouvé ces recettes plus que banales.', 'We found these recipes more than ordinary.', '我们觉得这些菜谱实在太普通了。'],
+        ['Nous avons trouvé ces recettes plus que banales.', 'We found these recipes utterly banal.', '我们觉得这些菜谱实在太普通了。'],
         ['Le vin recommandé s’est avéré être le plus cher de tous.', 'The recommended wine turned out to be the most expensive of all.', '推荐的那款酒结果是全场最贵的。']
       ]
     }

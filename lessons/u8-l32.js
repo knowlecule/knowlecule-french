@@ -134,7 +134,11 @@ window.LESSONS['u8-l32'] = {
       en: 'Stem-Doubling in appeler',
       zh: 'appeler 的双写 l 变位',
       note: 'appeler doubles the l before a silent ending (j’appelle, ils appellent), keeping a single l in nous appelons and vous appelez.',
-      zhNote: '除 nous / vous 外，其余人称在不发音词尾前双写 l（j’appelle, ils appellent）。'
+      zhNote: '除 nous / vous 外，其余人称在不发音词尾前双写 l（j’appelle, ils appellent）。',
+        examples: [
+          ['Je m’appelle Paul. Nous nous appelons Martin.', 'My name is Paul. Our surname is Martin.', '我叫保罗，我们姓马丹。'],
+          ['Ils appellent leur mère tous les jours.', 'They call their mother every day.', '他们每天给母亲打电话。']
+        ]
     }
   ]
 };

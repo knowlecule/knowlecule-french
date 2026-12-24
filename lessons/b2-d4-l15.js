@@ -74,7 +74,7 @@ window.LESSONS['b2-d4-l15'] = {
       title: 'Plaidoyer pour les petits commerces',
       lines: [
         ['Dans de nombreuses communes de 5 000 à 10 000 habitants, les librairies, les boucheries-charcuteries et les cafés ont mis la clé sous la porte.', 'In many towns of 5,000 to 10,000 inhabitants, bookstores, butcher-delis, and cafés have closed down.', '在许多五千至一万人的市镇里，书店、肉铺熟食店和咖啡馆纷纷关门倒闭。'],
-        ['Les commerçants estiment aussi la politique de piétonisation responsable : l’accès au stationnement est difficile et l’accès aux commerces est semé d’embûches.', 'Shopkeepers also blame pedestrianization policies: parking access is difficult and reaching shops is strewn with obstacles.', '商户们也认为步行化政策难辞其咎：停车变得困难，进店购物障碍重重。'],
+        ['Les commerçants estiment aussi la politique de piétonnisation responsable : l’accès au stationnement est difficile et l’accès aux commerces est semé d’embûches.', 'Shopkeepers also blame pedestrianization policies: parking access is difficult and reaching shops is strewn with obstacles.', '商户们也认为步行化政策难辞其咎：停车变得困难，进店购物障碍重重。'],
         ['Pourtant, les petits commerces proposent des produits locaux et vous permettent d’acheter exactement la quantité dont vous avez besoin.', 'Yet small shops offer local products and allow you to buy the exact quantity you need.', '然而小商铺提供本地产品，还允许顾客按实际需要精确购买。'],
         ['Pourquoi ne pas instaurer la première heure de stationnement gratuite ou la gratuité des transports en commun le samedi ?', 'Why not introduce the first hour of parking free or free public transit on Saturdays?', '何不实行首小时免费停车或周六公共交通免费呢？']
       ]

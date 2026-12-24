@@ -55,7 +55,7 @@ window.LESSONS['b1-u1-l1'] = {
         ['marrant, marrante', 'funny / amusing', '有趣的；好笑的'],
         ['une trentaine', 'about thirty', '三十左右', 'f'],
         ['avoir l’air', 'to seem / to look', '看起来；显得'],
-        ['se passer de', 'to do without', '省去；离开……不行'],
+        ['se passer de', 'to do without', '省去；不用……也行'],
         ['en tête à tête', 'face to face / one-on-one', '单独面对面']
       ]
     }
@@ -131,7 +131,7 @@ window.LESSONS['b1-u1-l1'] = {
     'apprécier': {
       tense: 'Présent',
       forms: [
-        ['je', 'apprécie'], ['nous', 'apprécions'],
+        ['j’', 'apprécie'], ['nous', 'apprécions'],
         ['tu', 'apprécies'], ['vous', 'appréciez'],
         ['il / elle', 'apprécie'], ['ils / elles', 'apprécient']
       ]

@@ -38,7 +38,7 @@ window.LESSONS['u9-l34'] = {
       zh: '计划与联络动词',
       items: [
         ['appeler', 'to call (by phone)', '给……打电话', 'v'],
-        ['s’appeler', 'to call each other', '互致电话', 'v'],
+        ['s’appeler', 'to call each other (on the phone)', '互相打电话', 'v'],
         ['rappeler', 'to call back', '回电；再打', 'v'],
         ['embrasser', 'to hug / kiss', '拥抱；亲吻', 'v'],
         ['essayer', 'to try', '尝试；力图', 'v'],
@@ -97,7 +97,7 @@ window.LESSONS['u9-l34'] = {
       forms: [
         ['je', 'rappelle'], ['nous', 'rappelons'],
         ['tu', 'rappelles'], ['vous', 'rappelez'],
-        ['il / elle', 'rappelle'], ['ils / elles', 'rapppellent'.replace('ppp','pp')]
+        ['il / elle', 'rappelle'], ['ils / elles', 'rappellent']
       ]
     },
     'embrasser': {
@@ -156,7 +156,11 @@ window.LESSONS['u9-l34'] = {
       en: 'ouvrir (like offrir) & essayer (y → i)',
       zh: 'ouvrir 与 essayer 的变位规则',
       note: 'ouvrir conjugates like -er verbs in the present (j’ouvre, tu ouvres). essayer changes y to i before a mute ending (j’essaie, nous essayons).',
-      zhNote: 'ouvrir 现在时词尾同第一组动词；essayer 在不发音词尾前 y 变为 i（j’essaie, nous essayons）。'
+      zhNote: 'ouvrir 现在时词尾同第一组动词；essayer 在不发音词尾前 y 变为 i（j’essaie, nous essayons）。',
+        examples: [
+          ['J’ouvre la fenêtre, vous ouvrez la porte.', 'I open the window, you open the door.', '我开窗，您开门。'],
+          ['J’essaie cette robe, nous essayons ce pantalon.', 'I try on this dress, we try on these trousers.', '我试这条裙子，我们试这条裤子。']
+        ]
     }
   ]
 };

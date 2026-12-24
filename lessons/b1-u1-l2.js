@@ -67,7 +67,7 @@ window.LESSONS['b1-u1-l2'] = {
         ['Longtemps réservé aux seuls étudiants, le partage d’appartement est de plus en plus souvent pratiqué par des adultes actifs.', 'Long reserved for students alone, apartment sharing is increasingly practiced by working adults.', '长期以来仅限于学生群体的合租，如今越来越多地受到职场成年人的青睐。'],
         ['Tous le disent : parmi les motivations matérielles, il y a le prix exorbitant des loyers, mais surtout le problème de l’espace.', 'Everyone says it: among material motivations, there is the exorbitant price of rents, and above all the problem of space.', '大家都这么说：在物质原因中，既有高得离谱的房租，更有空间问题。'],
         ['Pourquoi vivre dans un studio de 30 m² quand, pour le même prix, on pourrait partager un 100 m² à trois ?', 'Why live in a 30 m² studio when, for the same price, three people could share a 100 m² flat?', '花同样的钱，既然能三人合租一套 100 平米的公寓，何必挤在 30 平米的单间里呢？'],
-        ['« Je n’aime pas posséder, dit Magali. J’aime penser que je peux prendre une année sabbatique et partir demain pour un long voyage. Je ne veux pas m’encombrer. »', '"I don’t like owning things," says Magali. "I like thinking I can take a sabbatical year and leave tomorrow on a long trip. I don’t want to be weighed down."', '“我不喜欢占有物品，”玛加丽说，“我喜欢觉得自己随时可以休个学术长假，明天就出发去长途旅行。我不想被东西牵绊。”']
+        ['« Je n’aime pas posséder, dit Magali. J’aime penser que je peux prendre une année sabbatique et partir demain pour un long voyage. Je ne veux pas m’encombrer. »', '"I don’t like owning things," says Magali. "I like thinking I can take a sabbatical year and leave tomorrow on a long trip. I don’t want to be weighed down."', '“我不喜欢占有物品，”玛加丽说，“我喜欢觉得自己随时可以休一年长假，明天就出发去长途旅行。我不想被东西牵绊。”']
       ]
     },
     {
