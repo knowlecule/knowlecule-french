@@ -1,13 +1,13 @@
 # 分子知识 · Knowlecule French（A1 → B2）
 
-> **by NoliQ** · Zero-build Swiss-style interactive French learning system.  
-> 🌐 **在线直达**：[https://hughpengking03.github.io/knowlecule-french/](https://hughpengking03.github.io/knowlecule-french/)
+> **by Knowlecule（分子知识）** · Zero-build Swiss-style interactive French learning system.  
+> 🌐 **在线直达**：[https://knowlecule.github.io/knowlecule-french/](https://knowlecule.github.io/knowlecule-french/)
 
-欢迎来到 **NoliQ** 的开源知识项目 **分子知识 Knowlecule French**。这是一套面向法语零基础至高阶思辨（**A1 → A2 → B1 → B2**）的开源交互式学习系统，完整覆盖《你好！法语（*Le Nouveau Taxi!* 1–3）》A1–B1 与《*Alter Ego+* 4》B2 共 **32 单元 · 113 课**。
+欢迎来到 **Knowlecule（分子知识）** 的开源学习项目 **Knowlecule French**。这是一套面向法语零基础至高阶思辨（**A1 → A2 → B1 → B2**）的开源交互式学习系统，完整覆盖《你好！法语（*Le Nouveau Taxi!* 1–3）》A1–B1 与《*Alter Ego+* 4》B2 共 **32 单元 · 113 课**。
 
 产品采用零构建依赖与瑞士国际主义风格（Swiss International Style）网格排版，默认**法语 ↔ 英语**对应（支持按需开启 `+ 中文` 作为第三语言），并提供 **A1–B2 级别切换**、**教材指南（Curriculum Guide）**、**离线容错 `fr-FR` 语音朗读**、**课文整段跟读**、**动词六人称变位**、**拼写默写测验**与**本地 `progress.json` 进度数据库**。
 
-如果你觉得这个项目对你的法语学习有帮助，欢迎点亮右上角 **Star ⭐** 支持 **NoliQ**，也欢迎在 **Issues** 中提出建议、补充例句或分享你的学习反馈！
+如果你觉得这个项目对你的法语学习有帮助，欢迎点亮右上角 **Star ⭐** 支持 **Knowlecule**，也欢迎在 **Issues** 中提出建议、补充例句或分享你的学习反馈！
 
 ## 教材体系与学习路径（Educator’s Guide）
 
@@ -100,8 +100,8 @@
 
 ## 快速使用（零门槛上手）
 
-- **方式一：直接在线使用（推荐）**：打开 **[https://hughpengking03.github.io/knowlecule-french/](https://hughpengking03.github.io/knowlecule-french/)**，无需下载或配置任何环境，进度自动保存在本地浏览器。
-- **方式二：本地离线使用**：点击仓库右上角 **`Code → Download ZIP`**（或 `git clone https://github.com/hughpengking03/knowlecule-french.git`），解压后**直接双击打开 `index.html`**（原生支持 `file://`，无需安装 Node.js、无需构建、无需服务器）。
+- **方式一：直接在线使用（推荐）**：打开 **[https://knowlecule.github.io/knowlecule-french/](https://knowlecule.github.io/knowlecule-french/)**，无需下载或配置任何环境，进度自动保存在本地浏览器。
+- **方式二：本地离线使用**：点击仓库右上角 **`Code → Download ZIP`**（或 `git clone https://github.com/knowlecule/knowlecule-french.git`），解压后**直接双击打开 `index.html`**（原生支持 `file://`，无需安装 Node.js、无需构建、无需服务器）。
 - **本地进度数据库（`progress.json`）**：默认自动保存在浏览器 `localStorage`；点击目录栏 **`Link DB`**（或 **`New DB`**）即可绑定本地文件夹中的 `progress.json`（Chrome / Edge / Arc 支持自动双向读写并记住文件链接，Safari / Firefox 支持导入导出）。`progress.json` 已加入 `.gitignore`，每位用户都可在本地维护自己的个人学习数据库。
 - **GitHub Pages 一键部署**：推送到 GitHub 仓库后，在 `Settings → Pages` 中将 Branch 设为 `main` / `/ (root)` 保存即可上线。
 
