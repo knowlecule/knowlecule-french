@@ -95,8 +95,8 @@
 
 ## 快速使用（零门槛上手）
 
-- **方式一：直接在线使用（推荐）**：开启 GitHub Pages 后，陌生人无需下载或配置任何环境，打开链接即可开始学习，进度自动保存在本地浏览器。
-- **方式二：本地离线使用**：点击仓库右上角 **`Code → Download ZIP`**（或 `git clone`），解压后**直接双击打开 `index.html`**（原生支持 `file://`，无需安装 Node.js、无需构建、无需服务器）。
+- **方式一：直接在线使用（推荐）**：打开 **[https://hughpengking03.github.io/knowlecule-french/](https://hughpengking03.github.io/knowlecule-french/)**，无需下载或配置任何环境，进度自动保存在本地浏览器。
+- **方式二：本地离线使用**：点击仓库右上角 **`Code → Download ZIP`**（或 `git clone https://github.com/hughpengking03/knowlecule-french.git`），解压后**直接双击打开 `index.html`**（原生支持 `file://`，无需安装 Node.js、无需构建、无需服务器）。
 - **本地进度数据库（`progress.json`）**：默认自动保存在浏览器 `localStorage`；点击目录栏 **`Link DB`**（或 **`New DB`**）即可绑定本地文件夹中的 `progress.json`（Chrome / Edge / Arc 支持自动双向读写并记住文件链接，Safari / Firefox 支持导入导出）。`progress.json` 已加入 `.gitignore`，每位用户都可在本地维护自己的个人学习数据库。
 - **GitHub Pages 一键部署**：推送到 GitHub 仓库后，在 `Settings → Pages` 中将 Branch 设为 `main` / `/ (root)` 保存即可上线。
 
