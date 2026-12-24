@@ -1,8 +1,13 @@
 # 分子知识 · Knowlecule French（A1 → B2）
 
-**分子知识 Knowlecule French** 是面向法语零基础至高阶思辨（A1 → B2）的开源交互式学习系统，完整覆盖《你好！法语（*Le Nouveau Taxi!* 1–3）》A1–B1 与《*Alter Ego+* 4》B2 共 **32 单元 · 113 课**。
+> **by NoliQ** · Zero-build Swiss-style interactive French learning system.  
+> 🌐 **在线直达**：[https://hughpengking03.github.io/knowlecule-french/](https://hughpengking03.github.io/knowlecule-french/)
+
+欢迎来到 **NoliQ** 的开源知识项目 **分子知识 Knowlecule French**。这是一套面向法语零基础至高阶思辨（**A1 → A2 → B1 → B2**）的开源交互式学习系统，完整覆盖《你好！法语（*Le Nouveau Taxi!* 1–3）》A1–B1 与《*Alter Ego+* 4》B2 共 **32 单元 · 113 课**。
 
 产品采用零构建依赖与瑞士国际主义风格（Swiss International Style）网格排版，默认**法语 ↔ 英语**对应（支持按需开启 `+ 中文` 作为第三语言），并提供 **A1–B2 级别切换**、**教材指南（Curriculum Guide）**、**离线容错 `fr-FR` 语音朗读**、**课文整段跟读**、**动词六人称变位**、**拼写默写测验**与**本地 `progress.json` 进度数据库**。
+
+如果你觉得这个项目对你的法语学习有帮助，欢迎点亮右上角 **Star ⭐** 支持 **NoliQ**，也欢迎在 **Issues** 中提出建议、补充例句或分享你的学习反馈！
 
 ## 教材体系与学习路径（Educator’s Guide）
 
